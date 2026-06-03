@@ -93,3 +93,4 @@ touch background.png
 ls --color=auto
 touch background.jpg
 touch header.png
+touch footer.jpeg

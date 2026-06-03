@@ -355,3 +355,4 @@ more README.md
 find -name project
 cd ..
 ls --color=auto
+mv website website-boilerplate

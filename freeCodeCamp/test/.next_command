@@ -315,3 +315,6 @@ rmdir images
 rm ./images/background.jpg
 rmdir images
 ls --color=auto
+find -name assets
+mkdir ./clients/assets/icons
+mkdir ./client/assets/icons

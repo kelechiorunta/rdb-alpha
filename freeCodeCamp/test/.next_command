@@ -125,3 +125,7 @@ rm footer.jpeg
 ls --color=auto
 mv roboto.font roboto.woff
 ls --color=auto
+mv lato.font lato.woff
+mv lato.font lato.ttf
+ls --color=auto
+mv lato.woff lato.ttf

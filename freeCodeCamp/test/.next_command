@@ -354,3 +354,4 @@ echo for the freeCodeCamp bash lessons >> README.md
 more README.md
 find -name project
 cd ..
+ls --color=auto

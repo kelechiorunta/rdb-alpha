@@ -289,3 +289,6 @@ find client/src styles.css
 find client/src/styles.css
 find -name styles.css
 find -name src
+ls --color=auto
+find -name website
+find

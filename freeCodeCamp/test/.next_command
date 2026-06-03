@@ -364,3 +364,4 @@ find ./toms-website
 find ./webiste-boilerplate
 find ./website-boilerplate
 clear
+echo goodbye terminal

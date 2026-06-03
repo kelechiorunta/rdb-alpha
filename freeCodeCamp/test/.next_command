@@ -292,3 +292,4 @@ find -name src
 ls --color=auto
 find -name website
 find
+cd client

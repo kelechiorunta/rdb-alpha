@@ -366,3 +366,6 @@ find ./website-boilerplate
 clear
 echo goodbye terminal
 exit
+[ -d "$HOME/bin" ]
+[ -d "$HOME/.local/bin" ]
+'/vscode/bin/linux-x64/6a44c352bd24569c417e530095901b649960f9f8/node' -p '"d2a4c732df57" + JSON.stringify(process.env) + "d2a4c732df57"'
